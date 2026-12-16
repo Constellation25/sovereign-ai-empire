@@ -1,0 +1,13 @@
+# sovereign-ai-empire
+
+**Sovereign AIOS Node** • `Constellation25/sovereign-ai-empire` • License: `Apache-2.0`
+
+## Sovereign AIOS Vertical Integration
+- **Layer:** `LAYER_3_PORTALS_CANVAS` — End-user web portal, interactive canvas & sponsorship UI.
+- **Connected Obsidian WebView:** [Open Obsidian Vault WebView](https://github.io?node=sovereign-ai-empire&repo=Constellation25/sovereign-ai-empire)
+- **Full System Graph (`graph_data.json.gz`):** [Open C25 Graph Viewer](https://github.io?node=sovereign-ai-empire&repo=Constellation25/sovereign-ai-empire)
+- **Chained Entrypoint:** `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
+- **Assets:** `canvas.html` | `sponsorship.html` | `notebooks/sovereign-ai-empire_aios.ipynb` | `Dockerfile` | `vercel.json`
+
+## Verified Codebase Stack (2 Files)
+`{"HTML": 1}`
